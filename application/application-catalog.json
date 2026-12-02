@@ -27,11 +27,11 @@
       "platform": "android",
       "packageFileName": "big-retail.apk",
       "iconUrl": null,
-      "version": "1.0.19",
-      "versionCode": 1033,
-      "packageUrl": "https://github.com/B-G-HITECH-S-L/bg-classic-shop-app-release/releases/download/v1.0.19/big-retail.apk",
-      "sha256": "3cb22f74ae9fdcfb270a69397e6d971aeae83f6d6ad6d70e27e59c71b1f261b9",
-      "size": 84468267
+      "version": "1.0.20",
+      "versionCode": 1034,
+      "packageUrl": "https://github.com/B-G-HITECH-S-L/bg-classic-shop-app-release/releases/download/v1.0.20/big-retail.apk",
+      "sha256": "f153614474a342ca40593ff753075b40f3ae27e7ae42ee259121a0bff4e44033",
+      "size": 84779563
     }
   ]
 }
