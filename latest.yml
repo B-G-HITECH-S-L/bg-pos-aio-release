@@ -1,0 +1,8 @@
+version: 0.2.30
+files:
+  - url: https://github.com/B-G-HITECH-S-L/bg-pos-aio-release/releases/download/v-0.2.30/BiG-AIO-0.2.30-x64-setup.exe
+    sha512: orC51rgOUAR/XHgdxSUlfqFZ7e4wzMcOjpIkVHji3Y6CV31FWKH5ZqHguskSpZ8smB/3kfWc09lAAn2Q4cKyIQ==
+    size: 267777411
+path: BiG-AIO-0.2.30-x64-setup.exe
+sha512: orC51rgOUAR/XHgdxSUlfqFZ7e4wzMcOjpIkVHji3Y6CV31FWKH5ZqHguskSpZ8smB/3kfWc09lAAn2Q4cKyIQ==
+releaseDate: '2026-12-08T13:32:59.628Z'
